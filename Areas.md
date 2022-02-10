@@ -1,2 +1,3 @@
+## World Maps
 
-[World Map](https://drive.google.com/file/d/1R9y7oXXbIUcpH8ktgqt4Nb6tpTU1iQUi/view?usp=sharing)
+[Maps](https://drive.google.com/drive/u/2/folders/1hiNtkvFI_0AtTOY9a7mCYRvqkSiZDigx)
