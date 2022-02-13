@@ -13,7 +13,7 @@
 |Discipline|low/medium|yes|Some enemies do try knockdown attacks.|
 |Heal|low/medium|yes|Heal kits are common and easy to obtain.|
 |Hide|medium|yes|most enemies don't have high detect.|
-|Intimidate|none|yes||
+|Intimidate|limited|yes|Use for Weapon Master requirements and Barbarian Terrifying Rage feat.|
 |Listen|none|yes|AI doesn't put monsters into sneak mode.|
 |Lore|low|yes|Some items drop that will need identifying, but can you can also use merchants instead.|
 |MoveSilently|yes|yes|see Hide|
