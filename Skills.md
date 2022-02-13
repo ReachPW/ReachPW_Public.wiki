@@ -7,13 +7,13 @@
 |Bluff|none|yes||
 |Concentration`high|yes|Useful for casting classes|
 |CraftArmor|very low|yes|Default NWN behavior, but not tested.  Seems underpowered.  Might not have all crafting items available?|
-|CraftTrap|very low|yes|See CraftArmor.  Might be able to craft decent traps?|
+|CraftTrap|very low|yes|See CraftArmor.  Might be able to craft decent traps?  Untested.|
 |CraftWeapon|very low|yes|See CraftArmor|
 |DisableTrap|medium|yes|traps are common|
 |Discipline|low/medium|yes|Some enemies do try knockdown attacks.|
 |Heal|low/medium|yes|Heal kits are common and easy to obtain.|
 |Hide|medium|yes|most enemies don't have high detect.|
-|Intimidate|limited|yes|Use for Weapon Master requirements and Barbarian Terrifying Rage feat.|
+|Intimidate|limited|yes|Used for Weapon Master requirements and Barbarian Terrifying Rage feat.|
 |Listen|none|yes|AI doesn't put monsters into sneak mode.|
 |Lore|low|yes|Some items drop that will need identifying, but can you can also use merchants instead.|
 |MoveSilently|yes|yes|see Hide|
